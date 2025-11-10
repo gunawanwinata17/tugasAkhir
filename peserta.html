@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Peserta - Sistem Informasi Katekumen & Baptis Bayi</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.9/index.global.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.9/index.global.min.js"></script>
+  <script src="script/kalenderPeserta.js"></script>
+
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Paroki Santa Melania</h1>
+      <nav>
+        <ul>
+          <li><a href="peserta.html" class="active">Dashboard</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="login.html">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- ikon user -->
+    <a href="profilPeserta.html" class="user-info role-peserta">
+      <i class="fas fa-user-circle fa-2x"></i>
+      <span>Peserta</span>
+    </a>
+  </header>
+
+  <section class="container admin-page">
+    <h2>Dashboard Peserta</h2>
+
+    <div class="admin-section">
+      <h3><i class="fas fa-calendar-alt"></i> Jadwal Kegiatan</h3>
+      <div id="calendar"></div>
+      <div id="event-detail" class="event-detail" style="display: none;"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Paroki Santa Melania - Sistem Informasi Katekumen & Baptis Bayi</p>
+  </footer>
+
+
+</body>
+</html>

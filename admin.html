@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Sistem Informasi Katekumen & Baptis Bayi</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script/admin.js"></script>
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="navbar">
+    <div class="container navbar-flex">
+      <h1 class="logo">Paroki Santa Melania</h1>
+
+      <nav>
+        <ul>
+          <li><a href="admin.html" class="active" >Dashboard</a></li>
+          <li><a href="kelolaKegiatanAdmin.html">Kelola Data Katekumen</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+
+      <!-- ikon user -->
+      <div class="user-info role-admin">
+        <i class="fas fa-user-circle fa-2x"></i>
+        <span>Admin</span>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="container admin-page">
+    <h2>Dashboard Admin</h2>
+
+    <!-- grafik -->
+    <div class="admin-section">
+      <h3><i class="fas fa-chart-bar"></i> Statistik Data Pengguna & Pendaftaran</h3>
+      <div class="charts-container">
+        <div class="chart-box">
+          <h4>Distribusi Peran Pengguna</h4>
+          <canvas id="userChart"></canvas>
+        </div>
+        <div class="chart-box">
+          <h4>Status Pendaftaran</h4>
+          <canvas id="registerChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- data pengguna -->
+    <div class="admin-section">
+      <h3><i class="fas fa-users"></i> Kelola Data Peran Pengguna</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Peran</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Andi</td>
+            <td>Peserta Katekumen</td>
+            <td>
+              <button class="btn small">Edit</button>
+              <button class="btn small danger">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Sinta</td>
+            <td>Orangtua Bayi</td>
+            <td>
+              <button class="btn small">Edit</button>
+              <button class="btn small danger">Hapus</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- data pendaftaran-->
+    <div class="admin-section">
+      <h3><i class="fas fa-file-alt"></i> Kelola Pendaftaran Katekumen & Baptis Bayi</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Jenis Pendaftaran</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maria</td>
+            <td>Katekumen Dewasa</td>
+            <td>Menunggu</td>
+            <td>
+              <button class="btn small">Setujui</button>
+              <button class="btn small danger">Tolak</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Bayu</td>
+            <td>Baptis Bayi</td>
+            <td>Disetujui</td>
+            <td><button class="btn small">Detail</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- warta -->
+    <div class="admin-section">
+      <h3><i class="fas fa-newspaper"></i> Kelola Warta Katekumen & Baptis Bayi</h3>
+      <form>
+        <div class="form-group">
+          <label for="judul">Judul Warta</label>
+          <input type="text" id="judul" placeholder="Masukkan judul warta">
+        </div>
+        <div class="form-group">
+          <label for="isi">Isi Warta</label>
+          <textarea id="isi" rows="4" placeholder="Tulis isi warta"></textarea>
+        </div>
+        <button type="submit" class="btn">Publikasikan</button>
+      </form>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Paroki Santa Melania - Sistem Informasi Katekumen & Baptis Bayi</p>
+  </footer>
+
+  
+</body>
+</html>

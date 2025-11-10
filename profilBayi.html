@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Profil - Sistem Informasi Katekumen & Baptis Bayi</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Edit Profil Pengguna</h1>
+      <nav>
+        <ul>
+         <li><a href="ketua.html">Dashboard</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="login.html">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="container admin-page">
+    <h2><i class="fas fa-user-edit"></i> Edit Profil Bayi</h2>
+    <div class="admin-section">
+      <form>
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" value="Ketua Sub-seksi" required>
+        </div>
+        <div class="form-group">
+          <label for="telepon">No. Telepon Ayah/Ibu</label>
+          <input type="text" id="telepon" value="08123456789" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password Baru</label>
+          <input type="password" id="password" placeholder="Isi jika ingin mengganti password">
+        </div>
+        <button type="submit" class="btn">Simpan Perubahan</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Paroki Santa Melania - Sistem Informasi Katekumen & Baptis Bayi</p>
+  </footer>
+
+</body>
+</html>

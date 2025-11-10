@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Ketua Sub-seksi - Sistem Informasi Katekumen & Baptis Bayi</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.9/index.global.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.9/index.global.min.js"></script>
+  <script src="script/kalender.js"></script>
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Paroki Santa Melania</h1>
+      <nav>
+        <ul>
+          <li><a href="ketua.html" class="active">Dashboard</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="login.html">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+
+  <!-- ikon user -->
+      <a href="profilKetua.html" class="user-info role-ketua">
+        <i class="fas fa-user-circle fa-2x"></i>
+        <span>Ketua/Wakil</span>
+        </a>
+      </div>
+    </div>
+  
+  </header>
+
+  <section class="container admin-page">
+    <h2>Dashboard Ketua & Wakil Sub-Seksi Baptis Bayi & Katekumen</h2>
+
+    <!-- lalender -->
+    <div class="admin-section">
+      <h3><i class="fas fa-calendar-alt"></i> Data Kegiatan Katekumenat & Baptis Bayi</h3>
+      <div id="calendar"></div>
+      <div id="event-detail" class="event-detail" style="display: none;"></div>
+
+      <div id="form-container" class="event-form" style="display: none;">
+        <h4 id="form-title">Tambah Kegiatan</h4>
+        <form id="event-form">
+          <div class="form-group">
+            <label for="event-title">Judul Kegiatan</label>
+            <input type="text" id="event-title" placeholder="Nama kegiatan..." required>
+          </div>
+          <div class="form-group">
+            <label for="event-date">Tanggal</label>
+            <input type="date" id="event-date" required>
+          </div>
+          <button type="submit" class="btn">Simpan</button>
+          <button type="button" id="cancel-btn" class="btn danger">Batal</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- data peserta -->
+    <div class="admin-section">
+      <h3><i class="fas fa-users"></i> Data Peserta</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Jenis</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maria</td>
+            <td>Katekumen Dewasa</td>
+            <td>Aktif</td>
+          </tr>
+          <tr>
+            <td>Bayu</td>
+            <td>Baptis Bayi</td>
+            <td>Menunggu</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+
+<!-- footer-->
+  <footer>
+    <p>&copy; 2025 Paroki Santa Melania - Sistem Informasi Katekumen & Baptis Bayi</p>
+  </footer>
+
+</body>
+</html>
